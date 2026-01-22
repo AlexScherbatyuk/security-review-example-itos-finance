@@ -17,9 +17,9 @@ import { EnvLoader } from "../Util/Env.sol";
  * 3. forkSetup for an transactions they would like to call on the forked addresses outside
  * of the context of the unittests.
  *
- * When forking, your .env file MUST include DEPLOYED_ADDRS_PATH as a path from project root, which points
- * to the json file of deployed addresses. If you are not ready to test with forking, the path is not
- * necessary.
+ * When forking, if your .env includes DEPLOYED_ADDRS_PATH as a path from project root then we assume it points
+ * to the json file of deployed addresses. If you are not ready to test with forking or load addresses via other
+ * methods, the path is not necessary.
  */
 
 contract ForkableTest is EnvLoader, Test {
@@ -79,7 +79,7 @@ contract ForkableTest is EnvLoader, Test {
 
     function _forkSetup() internal {
         preSetup();
-        loadJsonFile();
+        tryLoadJsonFile();
         forkSetup();
         postSetup();
     }
