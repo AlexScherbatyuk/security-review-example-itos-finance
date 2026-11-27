@@ -1,0 +1,17 @@
+{
+  "lib/forge-std": {
+    "rev": "1de6eecf821de7fe2c908cc48d3ab3dced20717f"
+  },
+  "lib/openzeppelin-contracts": {
+    "rev": "28aed34dc5e025e61ea0390c18cac875bfde1a78"
+  },
+  "lib/prb-test": {
+    "rev": "39d6925bf5a7475f7e43247bd59a3e080d33200c"
+  },
+  "lib/v3-core": {
+    "rev": "d8b1c635c275d2a9450bd6a78f3fa2484fef73eb"
+  },
+  "lib/v3-periphery": {
+    "rev": "0682387198a24c7cd63566a2c58398533860a5d1"
+  }
+}
